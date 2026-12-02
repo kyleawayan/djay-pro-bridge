@@ -1,5 +1,10 @@
 # djay Pro Bridge — RANE SYSTEM ONE proof of concept
 
+> [!WARNING]
+> # djay Pro 6.0 is out: try native OSC first
+>
+> djay Pro 6.0 now includes [official OSC support](https://help.algoriddim.com/user-manual/djay-pro-mac/settings/osc) for sharing live deck and performance information with external apps. I’d definitely give that a try for your setup before using djay-pro-bridge.
+
 A macOS debugger that receives djay Pro’s RANE SYSTEM ONE controller data through MIDI SysEx: track metadata, playhead updates, waveforms, beat grids, cues, loops, artwork and library rows. No controller hardware is required for the tested setup.
 
 [![Play Video (YouTube) — djay Pro, the live waveform debugger, and a RANE SYSTEM ONE controller with a large play overlay.](./yt-thumbnail.jpg)](https://www.youtube.com/watch?v=3iI3Lo5fUzo)
