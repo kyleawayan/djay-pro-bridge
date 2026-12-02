@@ -1,5 +1,10 @@
 # djay Pro Bridge
 
+> [!WARNING]
+> # djay Pro 6.0 is out: try native OSC first
+>
+> djay Pro 6.0 now includes [official OSC support](https://help.algoriddim.com/user-manual/djay-pro-mac/settings/osc) for sharing live deck and performance information with external apps. I’d definitely give that a try for your setup before using djay-pro-bridge.
+
 A macOS tool that reads real-time deck state from [Algoriddim djay Pro](https://www.algoriddim.com/djay-pro-mac) using the macOS Accessibility API. This only supports djay Pro on Mac.
 
 > [!NOTE]
